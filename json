@@ -1,0 +1,569 @@
+[
+  {
+    "id": "a-e",
+    "name": "A&E",
+    "category": "Entertainment",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA2Njk5NA"
+  },
+  {
+    "id": "amc",
+    "name": "AMC",
+    "category": "Entertainment",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA2ODg0NA"
+  },
+  {
+    "id": "american-heroes-channel",
+    "name": "American Heroes Channel",
+    "category": "Documentary",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDEzNzkzNw"
+  },
+  {
+    "id": "animal-planet",
+    "name": "Animal Planet",
+    "category": "Documentary",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA2OTkyNA"
+  },
+  {
+    "id": "aspire",
+    "name": "Aspire",
+    "category": "Entertainment",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA2NzA5OA"
+  },
+  {
+    "id": "axs-tv",
+    "name": "AXS TV",
+    "category": "Music",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA2ODU3OQ"
+  },
+  {
+    "id": "bbc-america",
+    "name": "BBC America",
+    "category": "Entertainment",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA2OTQ5OQ"
+  },
+  {
+    "id": "bet",
+    "name": "BET",
+    "category": "Entertainment",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/presentation/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA2ODI1Mw"
+  },
+  {
+    "id": "bet-her",
+    "name": "BET Her",
+    "category": "Entertainment",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/presentation/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA2ODI1Mw"
+  },
+  {
+    "id": "catchy-comedy",
+    "name": "Catchy Comedy",
+    "category": "Comedy",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA3MTE0OQ"
+  },
+  {
+    "id": "cleo-tv",
+    "name": "Cleo Tv",
+    "category": "Entertainment",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA2ODQ3MA"
+  },
+  {
+    "id": "cmt",
+    "name": "CMT",
+    "category": "Music",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA2Njg5Mg"
+  },
+  {
+    "id": "comedy-central",
+    "name": "Comedy Central",
+    "category": "Comedy",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA3MDU0NQ"
+  },
+  {
+    "id": "cooking-channel",
+    "name": "Cooking Channel",
+    "category": "Lifestyle",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDE4OTU1MQ"
+  },
+  {
+    "id": "destination-america",
+    "name": "Destination America",
+    "category": "Documentary",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA3MTAwNA"
+  },
+  {
+    "id": "discovery",
+    "name": "Discovery",
+    "category": "Documentary",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA3MTA2Mw"
+  },
+  {
+    "id": "discovery-family",
+    "name": "Discovery Family",
+    "category": "Kids",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA2NjIxNQ"
+  },
+  {
+    "id": "discovery-life",
+    "name": "Discovery Life",
+    "category": "Lifestyle",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA2NjI4NQ"
+  },
+  {
+    "id": "discovery-turbo",
+    "name": "Discovery Turbo",
+    "category": "Automotive",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA2NzIzNQ"
+  },
+  {
+    "id": "earthx",
+    "name": "EarthX",
+    "category": "Documentary",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA2NjczMA"
+  },
+  {
+    "id": "fetv",
+    "name": "Fetv",
+    "category": "Entertainment",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA2NjEyNQ"
+  },
+  {
+    "id": "food-network",
+    "name": "Food Network",
+    "category": "Lifestyle",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA2NzQzMA"
+  },
+  {
+    "id": "fyi",
+    "name": "FyI",
+    "category": "Lifestyle",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA3MDIwMQ"
+  },
+  {
+    "id": "gameshow",
+    "name": "Gameshow",
+    "category": "Entertainment",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA3MTEwNw"
+  },
+  {
+    "id": "great",
+    "name": "Great",
+    "category": "Documentary",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA2Njk2NA"
+  },
+  {
+    "id": "hallmark-channel",
+    "name": "Hallmark Channel",
+    "category": "Entertainment",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA2NjMxNQ"
+  },
+  {
+    "id": "hallmark-family",
+    "name": "Hallmark Family",
+    "category": "Entertainment",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA3MTk0MQ"
+  },
+  {
+    "id": "hallmark-mysteries",
+    "name": "Hallmark Mysteries",
+    "category": "Entertainment",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA2NzgxMQ"
+  },
+  {
+    "id": "hgtv",
+    "name": "HGTV",
+    "category": "Lifestyle",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA3MDMyOQ"
+  },
+  {
+    "id": "history-channel",
+    "name": "History Channel",
+    "category": "Documentary",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA2NTc4Mg"
+  },
+  {
+    "id": "hsn",
+    "name": "HSN",
+    "category": "Shopping",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA2ODE1NA"
+  },
+  {
+    "id": "id",
+    "name": "ID",
+    "category": "Crime",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA2Njg1Mg"
+  },
+  {
+    "id": "lifetime",
+    "name": "Lifetime",
+    "category": "Entertainment",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA4NzM5Mw"
+  },
+  {
+    "id": "lmn",
+    "name": "LMN",
+    "category": "Entertainment",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA2NTkxMA"
+  },
+  {
+    "id": "logo",
+    "name": "Logo",
+    "category": "Entertainment",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDE3NDE1MA"
+  },
+  {
+    "id": "magnolia-network",
+    "name": "Magnolia Network",
+    "category": "Lifestyle",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA2NzA2Mg"
+  },
+  {
+    "id": "metv",
+    "name": "Metv",
+    "category": "Entertainment",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA2NzUwMQ"
+  },
+  {
+    "id": "metv-toons",
+    "name": "Metv Toons",
+    "category": "Animation",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA2NzM2MQ"
+  },
+  {
+    "id": "metv-plus",
+    "name": "Metv+",
+    "category": "Entertainment",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA2NjgwMA"
+  },
+  {
+    "id": "military-history",
+    "name": "Military History",
+    "category": "Documentary",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA2ODIxMA"
+  },
+  {
+    "id": "mtv",
+    "name": "MTv",
+    "category": "Music",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDE4ODA5MA"
+  },
+  {
+    "id": "mtv-classic",
+    "name": "MTV Classic",
+    "category": "Music",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDE4ODA1MA"
+  },
+  {
+    "id": "mtv-live",
+    "name": "MTV Live",
+    "category": "Music",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDEzNzczMQ"
+  },
+  {
+    "id": "mtv2",
+    "name": "MTV 2",
+    "category": "Music",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA2OTc4OA"
+  },
+  {
+    "id": "nick-jr",
+    "name": "Nick Jr",
+    "category": "Kids",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA2ODg5OA"
+  },
+  {
+    "id": "nickelodeon",
+    "name": "Nickelodeon",
+    "category": "Kids",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDIxNDU0OA"
+  },
+  {
+    "id": "nicktoons",
+    "name": "Nicktoons",
+    "category": "Animation",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDEzNzU4Nw"
+  },
+  {
+    "id": "paramount-network",
+    "name": "Paramount Network",
+    "category": "Entertainment",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDIxNDQwNQ"
+  },
+  {
+    "id": "pop-tv",
+    "name": "Pop Tv",
+    "category": "Entertainment",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA3OTc0MA"
+  },
+  {
+    "id": "qqvc",
+    "name": "QQVC",
+    "category": "Shopping",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDExMTIxNw"
+  },
+  {
+    "id": "sci",
+    "name": "SCI",
+    "category": "Science",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA3NzM5Mw"
+  },
+  {
+    "id": "startv",
+    "name": "Startv",
+    "category": "Entertainment",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA3NzI1MQ"
+  },
+  {
+    "id": "sundance-tv",
+    "name": "Sundance Tv",
+    "category": "Entertainment",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA4MjA3MA"
+  },
+  {
+    "id": "tastemade",
+    "name": "Tastemade",
+    "category": "Lifestyle",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDE4NDIwMA"
+  },
+  {
+    "id": "teenick",
+    "name": "Teenick",
+    "category": "Entertainment",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA4MDI3NA"
+  },
+  {
+    "id": "tlc",
+    "name": "TLC",
+    "category": "Lifestyle",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA3NjkzOQ"
+  },
+  {
+    "id": "trvl-channel",
+    "name": "Trvl Channel",
+    "category": "Travel",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA4MDU0OQ"
+  },
+  {
+    "id": "tv-land",
+    "name": "Tv Land",
+    "category": "Entertainment",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDE4MjYwMQ"
+  },
+  {
+    "id": "tv-one",
+    "name": "Tv One",
+    "category": "Entertainment",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA4MDE4MA"
+  },
+  {
+    "id": "uptv",
+    "name": "UpTv",
+    "category": "Entertainment",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA4MTE0Mg"
+  },
+  {
+    "id": "vh1",
+    "name": "VH1",
+    "category": "Music",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA4MjE0OA"
+  },
+  {
+    "id": "vice",
+    "name": "Vice",
+    "category": "Documentary",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA4MTQ3NA"
+  },
+  {
+    "id": "wetv",
+    "name": "Wetv",
+    "category": "Entertainment",
+    "logoUrl": "",
+    "description": "",
+    "isPremium": true,
+    "deepLinkUrl": "https://www.philo.com/player/player/broadcast/QnJvYWRjYXN0OjYwODU0ODg5OTY4MDA3Njc2Mg"
+  }
+]
